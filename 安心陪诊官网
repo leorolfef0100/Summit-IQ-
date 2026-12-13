@@ -1,0 +1,1153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>安心陪诊｜就医流程辅助服务 · 陪您把这一趟走完</title>
+<meta name="description" content="安心陪诊提供陪同引导、代办手续、取报告取药等就医流程辅助服务。明码标价、全程留痕。本公司不属于医疗机构，不提供诊断、报告解读与诊疗建议。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230F3D36'/%3E%3Cpath d='M14 26h36M14 38h36' stroke='%23F5F7F4' stroke-width='6'/%3E%3Ccircle cx='22' cy='26' r='7' fill='%23E8B22E'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<style>
+:root{
+  --pine:#0F3D36;
+  --pine-deep:#0A2B26;
+  --bamboo:#2E7D6B;
+  --paper:#F4F7F3;
+  --card:#FFFFFF;
+  --line:#D3DFD9;
+  --line-soft:#E6EDE8;
+  --ink:#152420;
+  --muted:#5B7069;
+  --warn:#BC4327;
+  --note:#E2A81E;
+  --radius:2px;
+  --wrap:1160px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  font-weight:400;font-size:16px;line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:"Noto Serif SC","Songti SC","SimSun",serif;font-weight:600;margin:0;line-height:1.25;letter-spacing:-.01em}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.mono{font-variant-numeric:tabular-nums}
+
+/* 顶部强制公示条 */
+.disclosure-bar{background:var(--warn);color:#fff;font-size:13px;line-height:1.6}
+.disclosure-bar .wrap{display:flex;gap:12px;align-items:flex-start;padding-top:10px;padding-bottom:10px}
+.disclosure-bar .tag{flex:none;border:1px solid rgba(255,255,255,.55);padding:0 6px;font-size:11px;letter-spacing:.08em;margin-top:2px}
+.disclosure-bar p{max-width:96ch}
+
+/* 页头 */
+.site-header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:70px}
+.brand-name{font-style:normal}
+.brand{display:flex;align-items:center;gap:10px;font-family:"Noto Serif SC",serif;font-size:19px;font-weight:700;letter-spacing:.02em;color:var(--pine)}
+.brand-mark{width:30px;height:30px;flex:none}
+.brand small{display:block;font-family:"Noto Sans SC",sans-serif;font-size:11px;font-weight:400;color:var(--muted);letter-spacing:.02em;line-height:1.2}
+.nav{display:flex;align-items:center;gap:26px;font-size:14.5px;color:#2C423C}
+.nav a{position:relative;padding:4px 0}
+.nav a:hover{color:var(--bamboo)}
+.nav a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--bamboo);transition:right .25s ease}
+.nav a:hover::after{right:0}
+.header-actions{display:flex;align-items:center;gap:14px}
+.phone-link{display:flex;align-items:center;gap:7px;font-size:14px;color:var(--pine);font-weight:500}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 20px;font-size:15px;font-weight:500;border-radius:var(--radius);transition:transform .18s ease,background .18s ease,color .18s ease;white-space:nowrap}
+.btn-primary{background:var(--pine);color:#fff}
+.btn-primary:hover{background:var(--pine-deep)}
+.btn-ghost{border:1px solid var(--pine);color:var(--pine)}
+.btn-ghost:hover{background:rgba(15,61,54,.06)}
+.btn-warn{background:var(--warn);color:#fff}
+.menu-toggle{display:none;width:42px;height:42px;align-items:center;justify-content:center;border:1px solid var(--line)}
+
+/* HERO */
+.hero{padding:64px 0 56px;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--bamboo);letter-spacing:.04em;margin-bottom:18px}
+.eyebrow::before{content:"";width:22px;height:1px;background:var(--bamboo)}
+h1{font-size:clamp(30px,4.4vw,54px);font-weight:700;color:var(--pine-deep);letter-spacing:-.015em}
+h1 em{font-style:normal;position:relative;white-space:nowrap}
+h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.08em;height:.32em;background:rgba(226,168,30,.42);z-index:-1}
+.lede{margin-top:20px;font-size:17px;line-height:1.85;color:#3B514A;max-width:33em}
+.cta-row{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.hero-note{margin-top:16px;font-size:13px;color:var(--muted)}
+
+/* 服务单卡片：页面签名元素 */
+.doc{
+  position:relative;background:var(--card);border:1px solid #C9D6D0;border-radius:2px;
+  padding:26px 24px 20px;box-shadow:0 14px 34px -22px rgba(10,43,38,.55);
+  transform:rotate(-.5deg);
+}
+.doc::before{
+  content:"";position:absolute;left:0;right:0;top:-1px;height:8px;
+  background:repeating-linear-gradient(90deg,var(--line) 0 8px,transparent 8px 16px);
+}
+.doc-head{display:flex;justify-content:space-between;align-items:flex-start;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.doc-title{font-family:"Noto Serif SC",serif;font-size:16px;font-weight:600;color:var(--pine);letter-spacing:.04em}
+.doc-no{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;text-align:right;line-height:1.5}
+.doc-no b{display:block;font-weight:500;color:#2C423C;letter-spacing:.04em}
+.doc-rows{margin-top:4px}
+.doc-row{display:flex;align-items:baseline;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line-soft);font-size:13.5px}
+.doc-row:last-child{border-bottom:0}
+.doc-row dt{flex:none;width:70px;color:var(--muted)}
+.doc-row dd{margin:0;flex:1;color:#22332E;font-weight:500}
+.doc-row dd small{display:block;font-weight:400;color:var(--muted);font-size:12px;margin-top:2px}
+.doc-check{margin-top:14px;border:1px solid var(--line);background:#FAFCFA;padding:12px 14px;font-size:12.5px;line-height:1.75;color:#3B514A}
+.doc-check b{color:var(--warn);font-weight:500}
+.doc-foot{display:flex;justify-content:space-between;align-items:flex-end;margin-top:14px}
+.stamp{
+  width:92px;height:92px;border:2px solid rgba(188,67,39,.55);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;text-align:center;
+  color:rgba(188,67,39,.75);font-size:11px;line-height:1.35;letter-spacing:.1em;
+  transform:rotate(-11deg);flex:none;
+}
+.doc-sign{font-size:12px;color:var(--muted);text-align:right}
+.doc-sign span{display:block;width:96px;border-bottom:1px solid #9FB3AC;height:20px;margin-bottom:4px;margin-left:auto}
+
+/* 成果条 */
+.stats{border-bottom:1px solid var(--line);background:#fff}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.stat{padding:22px 20px;border-right:1px solid var(--line-soft)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-family:"Noto Serif SC",serif;font-size:26px;font-weight:600;color:var(--pine);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.stat b i{font-style:normal;font-size:14px;margin-left:2px;color:var(--bamboo)}
+.stat span{display:block;font-size:12.5px;color:var(--muted);margin-top:4px}
+
+/* 通用区块 */
+.sec{padding:78px 0}
+.sec.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:32px;margin-bottom:40px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(24px,2.9vw,34px);color:var(--pine-deep)}
+.sec-head p{font-size:14.5px;color:var(--muted);max-width:44ch;line-height:1.8}
+.sec-head .head-note{font-size:12.5px;color:var(--muted);border-left:2px solid var(--note);padding-left:10px}
+
+/* 适合谁 */
+.scene-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line)}
+.scene{background:var(--paper);padding:26px 24px;min-height:172px;display:flex;flex-direction:column}
+.scene svg{width:26px;height:26px;color:var(--bamboo);margin-bottom:16px;flex:none}
+.scene h3{font-size:16.5px;color:var(--pine-deep);font-family:"Noto Sans SC",sans-serif;font-weight:500}
+.scene p{font-size:13.5px;color:var(--muted);line-height:1.75;margin-top:8px}
+
+/* 价目表 */
+table{width:100%;border-collapse:collapse;table-layout:fixed;background:#fff}
+.price-table{border-top:2px solid var(--pine)}
+.price-table th{text-align:left;font-size:13px;font-weight:500;color:var(--muted);padding:12px 16px;border-bottom:1px solid var(--line);background:#FAFCFB;white-space:nowrap}
+.price-table td{padding:16px;border-bottom:1px solid var(--line-soft);font-size:14px;vertical-align:top;color:#2A3F39}
+.price-table tr:last-child td{border-bottom:1px solid var(--line)}
+.price-table .name{font-weight:500;color:var(--pine-deep);font-size:15px}
+.price-table .name small{display:block;font-weight:400;font-size:12.5px;color:var(--muted);margin-top:4px;line-height:1.6}
+.price-table .num{font-family:"Noto Serif SC",serif;font-size:19px;color:var(--warn);font-variant-numeric:tabular-nums;white-space:nowrap}
+.price-table .num small{font-size:12px;color:var(--muted);font-family:"Noto Sans SC",sans-serif;display:block;margin-top:2px}
+.price-table .inc{font-size:13px;color:#44584F;line-height:1.7}
+.table-note{margin-top:14px;font-size:13px;color:var(--muted);display:flex;gap:8px;align-items:flex-start}
+.table-note::before{content:"";flex:none;width:3px;height:15px;background:var(--note);margin-top:4px}
+
+/* 四阶段 */
+.flow{display:grid;grid-template-columns:64px 26px 1fr;row-gap:0;margin-top:8px}
+.flow-num{grid-column:1;font-family:"Noto Serif SC",serif;font-size:15px;color:var(--bamboo);letter-spacing:.06em;padding:18px 0;justify-self:start}
+.flow-axis{grid-column:2;position:relative;justify-self:center;display:flex;justify-content:center}
+.flow-axis::before{content:"";position:absolute;top:0;bottom:0;width:1px;background:var(--line)}
+.flow-axis .dot{position:relative;z-index:1;width:9px;height:9px;background:var(--pine);border-radius:50%;margin-top:24px}
+.flow-body{grid-column:3;padding:16px 0 16px 26px;border-bottom:1px dashed var(--line-soft)}
+.flow-row:last-child .flow-body{border-bottom:0}
+.flow-body h3{font-size:17px;color:var(--pine-deep)}
+.flow-body p{font-size:14px;color:var(--muted);margin-top:6px;line-height:1.8;max-width:52ch}
+.flow-body .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.chip{font-size:12px;padding:3px 10px;border:1px solid var(--line);background:#fff;color:#3B514A;border-radius:100px}
+.flow-num span{display:block}
+.flow-row{display:contents}
+
+/* 案例 */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.filter{font-size:13.5px;padding:7px 14px;border:1px solid var(--line);background:#fff;color:#3B514A;transition:.2s}
+.filter[aria-pressed="true"]{background:var(--pine);color:#fff;border-color:var(--pine)}
+.case-list{border-top:1px solid var(--line)}
+.case{display:grid;grid-template-columns:200px 1fr 86px;gap:28px;padding:26px 4px;border-bottom:1px solid var(--line);align-items:start}
+.case-meta{font-size:13px;color:var(--muted);line-height:1.9}
+.case-meta b{display:block;font-size:14px;color:var(--pine-deep);font-weight:500;font-family:"Noto Sans SC",sans-serif}
+.case-meta .tag{display:inline-block;font-size:12px;border:1px solid var(--line);padding:1px 8px;margin-top:6px;color:#3B514A}
+.case-body p{font-family:"Noto Serif SC",serif;font-size:16.5px;line-height:1.95;color:#22332E}
+.case-body p::before{content:"“";color:var(--bamboo);margin-right:1px}
+.case-body p::after{content:"”";color:var(--bamboo)}
+.case-score{text-align:right;font-size:12.5px;color:var(--muted)}
+.case-score b{display:block;font-family:"Noto Serif SC",serif;font-size:20px;color:var(--note);font-weight:600;font-variant-numeric:tabular-nums}
+
+/* 文化墙 */
+.culture-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.values{border-left:2px solid var(--note);padding-left:22px}
+.values .v{margin-bottom:24px}
+.values .v h3{font-size:15px;font-family:"Noto Sans SC",sans-serif;font-weight:500;color:var(--bamboo);letter-spacing:.04em}
+.values .v p{font-size:15px;color:#2A3F39;margin-top:6px;line-height:1.85}
+.commitments{margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+.commit{background:#fff;padding:16px 18px}
+.commit h4{font-size:14px;font-family:"Noto Sans SC",sans-serif;font-weight:500;color:var(--pine-deep)}
+.commit p{font-size:12.5px;color:var(--muted);margin-top:4px;line-height:1.7}
+.staff-card{background:#fff;border:1px solid var(--line);padding:24px 22px}
+.staff-card h3{font-size:15px;font-family:"Noto Sans SC",sans-serif;font-weight:500;color:var(--pine)}
+.staff-card .sub{font-size:12.5px;color:var(--muted);margin-top:4px;line-height:1.7}
+.staff-table{margin-top:16px;font-size:13px}
+.staff-table th{text-align:left;font-weight:500;color:var(--muted);padding:8px 0;border-bottom:1px solid var(--line);font-size:12.5px}
+.staff-table td{padding:11px 0;border-bottom:1px dashed var(--line-soft);color:#2A3F39;vertical-align:middle}
+.staff-table td:last-child,.staff-table th:last-child{text-align:right;white-space:nowrap}
+.ok{color:var(--bamboo);font-size:12px}
+.ok::before{content:"";display:inline-block;width:5px;height:5px;background:var(--bamboo);border-radius:50%;margin-right:6px;vertical-align:middle}
+
+/* 七条红线 */
+.redlines{background:var(--pine-deep);color:#EDF2EF}
+.redlines .sec-head h2{color:#fff}
+.redlines .sec-head p{color:#B9CCC5}
+.redlines .head-note{border-left-color:var(--note);color:#B9CCC5}
+.rl-list{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.14)}
+.rl{background:var(--pine-deep);padding:22px 22px 22px 20px;display:flex;gap:16px;align-items:flex-start}
+.rl-no{font-family:"Noto Serif SC",serif;font-size:13px;color:var(--note);flex:none;letter-spacing:.06em;padding-top:3px}
+.rl p{font-size:15px;line-height:1.75;color:#E4EBE8}
+.rl-note{margin-top:22px;font-size:13px;color:#A9BEB6;line-height:1.85;border-top:1px solid rgba(255,255,255,.14);padding-top:16px}
+
+/* 公示 */
+.disclose-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.dcard{background:#fff;border:1px solid var(--line);padding:22px}
+.dcard h3{font-size:14px;font-family:"Noto Sans SC",sans-serif;font-weight:500;color:var(--pine);padding-bottom:12px;border-bottom:1px solid var(--line-soft);margin-bottom:12px}
+.dcard dl{display:grid;grid-template-columns:76px 1fr;gap:8px 10px;font-size:13px}
+.dcard dt{color:var(--muted)}
+.dcard dd{margin:0;color:#22332E}
+.dcard .lic{width:100%;height:104px;border:1px dashed var(--line);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:12px;margin-bottom:14px;background:#FAFCFB;text-align:center;padding:0 10px;line-height:1.6}
+
+/* FAQ */
+.faq{border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{display:flex;align-items:center;justify-content:space-between;gap:20px;width:100%;text-align:left;padding:18px 2px;font-size:15.5px;color:var(--pine-deep);font-weight:500}
+.faq-q .sign{flex:none;width:18px;height:18px;position:relative}
+.faq-q .sign::before,.faq-q .sign::after{content:"";position:absolute;background:var(--muted);transition:.25s}
+.faq-q .sign::before{left:0;right:0;top:8px;height:1.5px}
+.faq-q .sign::after{top:0;bottom:0;left:8px;width:1.5px}
+.faq-item[data-open="true"] .faq-q .sign::after{transform:scaleY(0)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{font-size:14px;color:#42564E;line-height:1.9;padding:0 2px 20px;max-width:72ch}
+.faq-item[data-open="true"] .faq-a{max-height:320px}
+
+/* 预约 */
+.booking-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+.booking-intro h2{font-size:clamp(24px,2.9vw,32px);color:var(--pine-deep)}
+.booking-intro p{font-size:14.5px;color:var(--muted);margin-top:14px;line-height:1.85;max-width:34ch}
+.side-list{margin-top:24px;font-size:13px;color:#3B514A}
+.side-list li{display:flex;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line-soft);align-items:flex-start}
+.side-list li b{color:var(--pine);font-weight:500;flex:none;width:74px}
+.form{background:#fff;border:1px solid var(--line);padding:28px 26px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.field label{font-size:13px;color:#33473F}
+.field label i{color:var(--warn);font-style:normal;margin-left:2px}
+.field input,.field select,.field textarea{
+  font:inherit;font-size:14px;color:var(--ink);background:#FAFCFA;
+  border:1px solid var(--line);border-radius:2px;padding:10px 12px;width:100%;
+  transition:border-color .18s ease,background .18s ease;
+}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--bamboo);background:#fff}
+.field textarea{resize:vertical;min-height:76px;line-height:1.7}
+.consents{border-top:1px solid var(--line-soft);margin-top:8px;padding-top:18px}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:#3B514A;line-height:1.75;margin-bottom:12px}
+.consent input{width:16px;height:16px;flex:none;margin-top:3px;accent-color:var(--pine)}
+.consent b{color:var(--warn);font-weight:500}
+.form-foot{display:flex;align-items:center;gap:16px;margin-top:6px;flex-wrap:wrap}
+.form-hint{font-size:12px;color:var(--muted);flex:1;min-width:180px;line-height:1.7}
+.err{color:var(--warn);font-size:12.5px;margin-top:8px;display:none}
+.err.show{display:block}
+
+.result{display:none;background:#fff;border:1px solid var(--pine);padding:28px 26px}
+.result.show{display:block}
+.result-head{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1px solid var(--line);padding-bottom:14px}
+.result-head h3{font-size:16px;color:var(--pine)}
+.result-no{font-size:13px;color:var(--warn);font-variant-numeric:tabular-nums;letter-spacing:.04em}
+.result dl{margin-top:14px;display:grid;grid-template-columns:84px 1fr;gap:9px 12px;font-size:13.5px}
+.result dt{color:var(--muted)}
+.result dd{margin:0;color:#22332E}
+.summary{margin-top:16px;background:#FAFCFA;border:1px dashed var(--line);padding:14px;font-size:12.5px;line-height:1.9;color:#3B514A;white-space:pre-wrap;font-family:"Noto Sans SC",sans-serif}
+.result-actions{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.result-tip{margin-top:14px;font-size:12.5px;color:var(--muted);line-height:1.8}
+
+/* 页脚 */
+footer{background:var(--pine-deep);color:#C7D6D1;padding:52px 0 26px;font-size:13px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.14)}
+.foot-grid h4{font-size:14px;color:#fff;font-family:"Noto Sans SC",sans-serif;font-weight:500;margin-bottom:12px}
+.foot-grid p{line-height:1.9;color:#A9BEB6}
+.foot-links a{display:block;padding:4px 0;color:#C7D6D1}
+.foot-links a:hover{color:#fff}
+.foot-disc{margin-top:18px;font-size:12px;color:#8FA69D;line-height:1.9;max-width:88ch}
+.copyright{margin-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:#8FA69D}
+
+/* 响应式 */
+@media (max-width:1040px){
+  .hero-grid{grid-template-columns:1fr;gap:40px}
+  .doc{transform:none;max-width:520px}
+  .culture-grid,.booking-wrap{grid-template-columns:1fr;gap:36px}
+  .disclose-grid{grid-template-columns:1fr 1fr}
+  .case{grid-template-columns:1fr;gap:12px}
+  .case-score{text-align:left}
+  .case-score b{display:inline;margin-right:6px}
+}
+@media (max-width:860px){
+  .nav{
+    position:fixed;left:0;right:0;top:0;bottom:0;background:#fff;z-index:50;
+    flex-direction:column;align-items:flex-start;justify-content:flex-start;
+    padding:88px 26px 26px;gap:0;transform:translateY(-8px);opacity:0;visibility:hidden;pointer-events:none;transition:.22s ease;
+  }
+  .nav.open{transform:none;opacity:1;visibility:visible;pointer-events:auto}
+  .nav a{width:100%;padding:14px 0;border-bottom:1px solid var(--line-soft);font-size:16px}
+  .nav a::after{display:none}
+  .menu-toggle{display:inline-flex;position:relative;z-index:60}
+  .phone-link{display:none}
+  .stats .wrap{grid-template-columns:1fr 1fr}
+  .stat:nth-child(2){border-right:0}
+  .stat:nth-child(1),.stat:nth-child(2){border-bottom:1px solid var(--line-soft)}
+  .scene-grid{grid-template-columns:1fr}
+  .sec{padding:54px 0}
+  .sec-head{margin-bottom:28px}
+  .rl-list{grid-template-columns:1fr}
+  .disclose-grid{grid-template-columns:1fr}
+  .commitments{grid-template-columns:1fr}
+  .form-row{grid-template-columns:1fr}
+  .flow{grid-template-columns:46px 20px 1fr}
+  .flow-body{padding-left:16px}
+  .foot-grid{grid-template-columns:1fr;gap:26px}
+  .disclosure-bar{font-size:12.5px}
+  .price-table{font-size:13px}
+  .price-table thead{display:none}
+  .price-table,.price-table tbody,.price-table tr,.price-table td{display:block;width:100%}
+  .price-table tr{border-bottom:1px solid var(--line);padding:14px 0}
+  .price-table td{border:0;padding:3px 0}
+  .price-table .num{padding-top:8px}
+}
+@media (max-width:520px){
+  .wrap{padding:0 18px}
+  h1{font-size:29px}
+  .lede{font-size:15.5px}
+  .cta-row .btn{flex:1;justify-content:center}
+  .doc{padding:20px 18px}
+  .doc-row dt{width:62px}
+}
+
+/* 手机端可读性与点击区修正 */
+@media (max-width:860px){
+  .menu-toggle{width:44px;height:44px}
+  .disclosure-bar{font-size:13.5px}
+  .hero-note,.table-note{font-size:13.5px}
+  .stat span{font-size:13px}
+  .scene{min-height:0;padding:22px 20px}
+  .scene svg{margin-bottom:12px}
+  .scene p{font-size:14px}
+  .case-meta{font-size:13.5px}
+  .dcard dl,.dcard dt,.dcard dd{font-size:13.5px}
+  .commit p{font-size:13px}
+  .staff-table{font-size:13.5px}
+  .faq-q{font-size:16px;padding:20px 2px;min-height:52px}
+  .faq-a p{font-size:15px}
+  .filter{padding:10px 16px;min-height:44px}
+  .field label{font-size:14px}
+  .field input,.field select,.field textarea{font-size:16px;padding:12px}
+  .consent{font-size:14px}
+  .consent input{width:18px;height:18px}
+  .result dt,.result dd{font-size:14px}
+  .foot-links a{padding:10px 0;min-height:44px;display:flex;align-items:center}
+  .foot-grid p,.foot-disc{font-size:13px}
+  .price-table td::before{
+    content:attr(data-label);
+    display:inline-block;min-width:52px;
+    color:var(--muted);font-size:13px;
+  }
+  .price-table .num{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+  .price-table .num::before{content:attr(data-label);font-family:"Noto Sans SC",sans-serif;font-size:13px;color:var(--muted);font-weight:400}
+  .price-table .inc::before{content:attr(data-label);display:block;font-size:13px;color:var(--muted);margin-bottom:3px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== 顶部强制公示 ===== -->
+<div class="disclosure-bar">
+  <div class="wrap">
+    <span class="tag">公示</span>
+    <p data-edit="disclaimer">本公司仅提供就医流程辅助服务，不属于医疗机构，不提供诊断、报告解读、诊疗建议，所有医疗决策遵从执业医师指导。</p>
+  </div>
+</div>
+
+<!-- ===== 页头 ===== -->
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" fill="#0F3D36"/>
+        <path d="M14 26h36M14 38h36" stroke="#F5F7F4" stroke-width="6"/>
+        <circle cx="22" cy="26" r="7" fill="#E2A81E"/>
+      </svg>
+      <span><i class="brand-name" data-edit="brand">安心陪诊</i><small data-edit="brandSub">就医流程辅助服务</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#scenes">适合谁</a>
+      <a href="#price">服务与价目</a>
+      <a href="#flow">服务流程</a>
+      <a href="#cases">真实反馈</a>
+      <a href="#culture">企业文化</a>
+      <a href="#redlines">七条红线</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="header-actions">
+      <a class="phone-link" data-tel="phone" href="tel:02788880000">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 4h3l2 5-2 1a11 11 0 0 0 6 6l1-2 5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+        <span class="mono" data-edit="phone">027-8888 0000</span>
+      </a>
+      <a class="btn btn-primary" href="#booking">预约咨询</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== 首屏 ===== -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow" data-edit="eyebrow">湖北 · 武汉及周边县市 · 明码标价</span>
+      <h1>陪您把这一趟<br><em>就医的路</em>走完</h1>
+      <p class="lede" data-edit="lede">挂号、排队、缴费、找科室、取报告、取药——上了年纪的人独自跑一趟医院，最难的往往不是看病，是这些跑腿和认路。我们做的是流程上的人和事，医疗判断永远交给医生。</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#booking">填写预约单</a>
+        <a class="btn btn-ghost" href="#price">先看服务与价目</a>
+      </div>
+      <p class="hero-note" data-edit="heroNote">提交后由专属陪诊顾问联系您，确认需求与风险后再签约上门，不预收定金。</p>
+    </div>
+
+    <div class="doc" aria-label="服务单样例">
+      <div class="doc-head">
+        <span class="doc-title">陪同就医服务单</span>
+        <span class="doc-no mono">单号<b data-edit="docNo">AY-2026-1212-08</b></span>
+      </div>
+      <dl class="doc-rows">
+        <div class="doc-row"><dt>服务项目</dt><dd><span data-edit="docItem">半天陪诊 · 门诊全流程</span><small data-edit="docItemSub">4 小时内，超时按 50 元/小时计</small></dd></div>
+        <div class="doc-row"><dt>就诊医院</dt><dd><span data-edit="docHospital">同济医院（汉口院区）</span><small data-edit="docHospitalSub">由客户指定院区与科室</small></dd></div>
+        <div class="doc-row"><dt>服务时段</dt><dd class="mono"><span data-edit="docTime">07:30 — 11:30</span><small data-edit="docTimeSub">建议早于号源 40 分钟到院</small></dd></div>
+        <div class="doc-row"><dt>服务内容</dt><dd><span data-edit="docService">引导就诊 · 取号排队 · 代办缴费 · 取报告 · 取药</span><small data-edit="docServiceSub">客观记录医嘱、协助转述，不做任何医疗判断</small></dd></div>
+        <div class="doc-row"><dt>不含费用</dt><dd><span data-edit="docExcl">挂号、检查、药费等医院原生费用</span><small data-edit="docExclSub">由客户自行承担，我们不加价、不倒号</small></dd></div>
+      </dl>
+      <div class="doc-check"><b>边界确认：</b><span data-edit="docBoundary">本单不含报告解读、病情判断与用药建议；如遇突发不适，第一时间通知紧急联系人与院内医护。</span></div>
+      <div class="doc-foot">
+        <div class="stamp"><span data-edit="stamp1"></span><br><span data-edit="stamp2">服务边界 已告知</span></div>
+        <div class="doc-sign"><span></span><span data-edit="docSignLabel">客户签收</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 成果条 ===== -->
+<section class="stats">
+  <div class="wrap">
+    <div class="stat"><b class="mono"><span data-edit="stat1v"></span><i data-edit="stat1u">       3,200 +   累计陪同就医人次</i></b><span data-edit="stat1l"></span></div>
+    <div class="stat"><b class="mono"><span data-edit="stat2v"> </span><i data-edit="stat2u">     18 家     常驻协作医院院区</i></b><span data-edit="stat2l"></span></div>
+    <div class="stat"><b class="mono"><span data-edit="stat3v"></span><i data-edit="stat3u">        98.6%  家属回访满意度</i></b><span data-edit="stat3l"></span></div>
+    <div class="stat"><b class="mono"><span data-edit="stat4v"></span><i data-edit="stat4u">          8 分钟  工作时段平均首次响应</i></b><span data-edit="stat4l"></span></div>
+  </div>
+</section>
+
+<!-- ===== 适合谁 ===== -->
+<section class="sec" id="scenes">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>这几种情况，找我们最合适</h2>
+      </div>
+      <p>不是所有就医都需要陪诊。我们把最常见的几类场景和对应的做法写清楚，能省掉一次电话沟通。</p>
+    </div>
+    <div class="scene-grid">
+      <div class="scene">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="7" r="3.2"/><path d="M4.5 20c0-3.6 3.4-6 7.5-6s7.5 2.4 7.5 6"/></svg>
+        <h3>老人独自就医</h3>
+        <p>看不清指示牌、听不懂科室叫号、手机挂号不会操作。陪诊师全程在身边，代为排队与沟通。</p>
+      </div>
+      <div class="scene">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21s-7-4.6-7-10a7 7 0 0 1 14 0c0 5.4-7 10-7 10z"/><circle cx="12" cy="11" r="2.4"/></svg>
+        <h3>异地就医不熟路</h3>
+        <p>第一次来武汉的大医院，分院区、分楼栋，找错一次就耽误半天。按院区提前踩点，到院直接走流程。</p>
+      </div>
+      <div class="scene">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 12h4l2 5 4-12 2 7h6"/></svg>
+        <h3>术后与行动不便</h3>
+        <p>打石膏、拄拐、术后复查，走动吃力。可带轮椅与基础防护用品，按楼层安排最短路线。</p>
+      </div>
+      <div class="scene">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v8M8 12h8"/></svg>
+        <h3>孕产与带娃检查</h3>
+        <p>产检排队时间长、抱着孩子不方便。可协助抱娃、取号、取报告，家属可不到场。</p>
+      </div>
+      <div class="scene">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="1.5"/><path d="M8 9h8M8 13h5"/></svg>
+        <h3>子女在外地</h3>
+        <p>人在外地赶不回来，又不放心老人自己去。服务过程按节点留痕，家属可随时查进度。</p>
+      </div>
+      <div class="scene">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 3h9l3 3v15H6z"/><path d="M9 12h6M9 16h4"/></svg>
+        <h3>只要代办手续</h3>
+        <p>人不用陪，只需要有人帮忙取报告、取药、办出入院。按件计价，不用买整天。</p>
+      </div>
+    </div>
+    <p class="table-note" style="margin-top:18px">高龄、危重、认知障碍、传染病急性期等情况，我们会在接单前单独做风险评估；不适合承接的会直接说明，并建议家属陪同或选择其他方式。</p>
+  </div>
+</section>
+
+<!-- ===== 服务与价目 ===== -->
+<section class="sec alt" id="price">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2>服务项目与价目</h2></div>
+      <div class="head-note">以下是示例价目，正式价目以签约时的《服务项目与价目附件》为准，全院区同价，不按楼层、不按科室加价。</div>
+    </div>
+
+    <table class="price-table" data-table="services">
+      <colgroup>
+        <col style="width:26%"><col style="width:11%"><col style="width:14%"><col style="width:49%">
+      </colgroup>
+      <thead>
+        <tr><th>服务项目</th><th>时长</th><th>服务费</th><th>包含内容与边界</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="name">半天陪诊<small>门诊全流程，最常选</small></td>
+          <td data-label="时长">4 小时内</td>
+          <td class="num mono" data-label="服务费">198 元<small>超时 50 元/小时</small></td>
+          <td class="inc" data-label="包含内容与边界">引导就诊、取号排队、代办缴费、陪同候诊、取报告、取药、客观记录医嘱、协助转述沟通。不含报告解读与病情判断。</td>
+        </tr>
+        <tr>
+          <td class="name">全天陪诊<small>多科室、检查分散在不同楼栋</small></td>
+          <td data-label="时长">8 小时内</td>
+          <td class="num mono" data-label="服务费">358 元<small>超时 50 元/小时</small></td>
+          <td class="inc" data-label="包含内容与边界">含半天陪诊全部内容，并覆盖多科室往返、跨楼栋检查引导、午间看护、代买餐食等生活辅助。</td>
+        </tr>
+        <tr>
+          <td class="name">代取报告<small>检查结果已出，人不用到</small></td>
+          <td data-label="时长">按件</td>
+          <td class="num mono" data-label="服务费">88 元<small>含院内往返</small></td>
+          <td class="inc" data-label="包含内容与边界">凭授权到院打印、领取报告与影像资料，密封交付。报告内容我们不解读、不判断，原样交还。</td>
+        </tr>
+        <tr>
+          <td class="name">代取药<small>复诊开药、慢病续方</small></td>
+          <td data-label="时长">按件</td>
+          <td class="num mono" data-label="服务费">68 元<small>药费另计</small></td>
+          <td class="inc" data-label="包含内容与边界">凭处方取药、核对药名与数量、冷链药品单独说明。不代问用药剂量，不调整用药方案。</td>
+        </tr>
+        <tr>
+          <td class="name">代办出入院手续<small>住院、出院结算</small></td>
+          <td data-label="时长">按件</td>
+          <td class="num mono" data-label="服务费">158 元<small>窗口排队另计</small></td>
+          <td class="inc" data-label="包含内容与边界">协助办理住院登记、押金缴纳、出院结算、票据整理。不代签任何具有法律效力的医疗文书。</td>
+        </tr>
+        <tr>
+          <td class="name">异地就医陪同<small>跨省，跨市来汉</small></td>
+          <td data-label="时长">按天</td>
+          <td class="num mono" data-label="服务费">面议<small>按行程与院区核算</small></td>
+          <td class="inc" data-label="包含内容与边界">含到院接站引导、住宿与交通建议、连续多日陪同。跨市行程需提前 3 天预约。</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="table-note">挂号费、检查费、药费、住院押金等医院原生费用由客户自行承担，我们只收服务费，不加价、不倒卖号源、不承诺加号。所有服务费可开票。</p>
+  </div>
+</section>
+
+<!-- ===== 服务流程 ===== -->
+<section class="sec" id="flow">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2>一趟陪诊，四步走完</h2></div>
+      <p>按国标的三段式流程走：信息公示、委托受理、交付收尾。每一步都有单据，事后可查。</p>
+    </div>
+
+    <div class="flow">
+      <div class="flow-row">
+        <div class="flow-num"><span class="mono">01</span></div>
+        <div class="flow-axis"><span class="dot"></span></div>
+        <div class="flow-body">
+          <h3>先讲清边界，再谈需求</h3>
+          <p>第一次沟通不谈钱：先确认你需要的到底是陪伴、跑腿，还是有人帮忙拿主意——最后这种我们做不了，会明确告诉你。</p>
+          <div class="tags"><span class="chip">服务边界告知</span><span class="chip">首轮风险筛查</span><span class="chip">价目与投诉渠道公示</span></div>
+        </div>
+      </div>
+      <div class="flow-row">
+        <div class="flow-num"><span class="mono">02</span></div>
+        <div class="flow-axis"><span class="dot"></span></div>
+        <div class="flow-body">
+          <h3>委托受理，四份文书签清楚</h3>
+          <p>确认承接前先做接单风险评估：高龄、危重、认知障碍、无人陪同等情形单独强化告知，不适合的会建议改约或拒单。签约包包含服务协议、独立风险告知书、隐私信息授权书、服务项目与价目附件。</p>
+          <div class="tags"><span class="chip">风险评估表</span><span class="chip">服务协议</span><span class="chip">风险告知书</span><span class="chip">隐私授权书</span></div>
+        </div>
+      </div>
+      <div class="flow-row">
+        <div class="flow-num"><span class="mono">03</span></div>
+        <div class="flow-axis"><span class="dot"></span></div>
+        <div class="flow-body">
+          <h3>到院执行，只做流程辅助</h3>
+          <p>派单时核验陪诊师培训记录与工牌。到院、取号、就诊、检查、取药、离院六个节点都记录时间，家属可在进度页查看。遇突发不适，第一时间通知紧急联系人与院内医护。</p>
+          <div class="tags"><span class="chip">工牌核验</span><span class="chip">节点留痕</span><span class="chip">单据签收</span></div>
+        </div>
+      </div>
+      <div class="flow-row">
+        <div class="flow-num"><span class="mono">04</span></div>
+        <div class="flow-axis"><span class="dot"></span></div>
+        <div class="flow-body">
+          <h3>交付收尾，回访与归档</h3>
+          <p>报告、票据当面交还并签收。结束后 72 小时内回访满意度，问题登记进投诉台账。整套档案按留存期保存，到期销毁，只有管理员、对接陪诊师和你本人能查。</p>
+          <div class="tags"><span class="chip">交付确认单</span><span class="chip">72 小时回访</span><span class="chip">留存期管理</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 案例 ===== -->
+<section class="sec alt" id="cases">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2>陪过的那些人，他们怎么说</h2></div>
+      <p>以下均为脱敏后的真实服务反馈，姓名与具体住址已做处理，经客户同意后展示。</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="按服务类型筛选">
+      <button class="filter" data-filter="all" aria-pressed="true">全部</button>
+      <button class="filter" data-filter="half" aria-pressed="false">半天陪诊</button>
+      <button class="filter" data-filter="full" aria-pressed="false">全天陪诊</button>
+      <button class="filter" data-filter="errand" aria-pressed="false">代办跑腿</button>
+    </div>
+
+    <div class="case-list" id="caseList" data-list="cases">
+      <article class="case" data-type="half">
+        <div class="case-meta"><b>张女士 · 72 岁</b>同济医院 汉口院区<span class="tag">半天陪诊</span><span class="tag">2026.11</span></div>
+        <div class="case-body"><p>我妈一个人去复查，我在广州回不来。陪诊师早上七点半就在门诊楼门口等着，全程发消息告诉我到哪一步了。检查做完把单子一张张摊开讲给我妈听，只念医生写的，一句都没自己添。</p></div>
+        <div class="case-score"><b>5.0</b>家属评分</div>
+      </article>
+
+      <article class="case" data-type="full">
+        <div class="case-meta"><b>李先生 · 68 岁</b>协和医院 本部<span class="tag">全天陪诊</span><span class="tag">2026.10</span></div>
+        <div class="case-body"><p>两个科室在两头，一个在六楼一个在负一楼，我自己跑肯定转晕。小姑娘推着轮椅带我跑了一整天，中午还帮我把饭买上来。走的时候把所有票据装进文件袋，写了张清单让我核对。</p></div>
+        <div class="case-score"><b>5.0</b>客户评分</div>
+      </article>
+
+      <article class="case" data-type="errand">
+        <div class="case-meta"><b>王阿姨 · 65 岁</b>人民医院 东院<span class="tag">代取报告</span><span class="tag">2026.11</span></div>
+        <div class="case-body"><p>报告出来了我腿脚不方便，就下了个代取的单。当天下午就送到家里，袋子是封好的，还提醒我先别拆、直接拿给医生看。这话说得对，我听劝。</p></div>
+        <div class="case-score"><b>4.8</b>客户评分</div>
+      </article>
+
+      <article class="case" data-type="half">
+        <div class="case-meta"><b>陈先生 · 家属</b>中南医院<span class="tag">半天陪诊</span><span class="tag">2026.09</span></div>
+        <div class="case-body"><p>最满意的是先说清楚了不能干什么。签协议的时候专门有一页讲风险，说他们不做判断、不替我父亲拿主意，当时还觉得啰嗦，事后想明白了，这才是敢托付的原因。</p></div>
+        <div class="case-score"><b>5.0</b>家属评分</div>
+      </article>
+
+      <article class="case" data-type="errand">
+        <div class="case-meta"><b>刘女士 · 58 岁</b>中医院 花园山<span class="tag">代取药</span><span class="tag">2026.10</span></div>
+        <div class="case-body"><p>慢病的药每个月都要跑一趟，实在折腾。现在提前把处方发过去，药取好送上门，药名数量对着单子核过。有一味要冷藏，专门用保温袋装来的。</p></div>
+        <div class="case-score"><b>4.9</b>客户评分</div>
+      </article>
+
+      <article class="case" data-type="full">
+        <div class="case-meta"><b>周先生 · 74 岁</b>同济医院 光谷院区<span class="tag">全天陪诊</span><span class="tag">2026.08</span></div>
+        <div class="case-body"><p>老伴住院办手续，我一个人又要看人又要跑窗口。陪诊师把住院登记、押金、出院结算全跑完了，票据整理得整整齐齐。人很稳，话不多，做事利索。</p></div>
+        <div class="case-score"><b>5.0</b>客户评分</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 企业文化墙 ===== -->
+<section class="sec" id="culture">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2>我们这家公司是什么样</h2></div>
+      <p>做陪诊的，最怕把话说满。我们把能承诺的和不能承诺的，都摆在同一面墙上。</p>
+    </div>
+
+    <div class="culture-grid">
+      <div>
+        <div class="values">
+          <div class="v">
+            <h3>使命</h3>
+            <p>让每一个独自走进医院的人，都有人替他把流程跑明白。</p>
+          </div>
+          <div class="v">
+            <h3>我们相信的事</h3>
+            <p>陪诊的价值不在替人做决定，而在让人少走一趟冤枉路、少排一次冤枉队。医疗判断是医生的事，把这件事分清，服务才做得长久。</p>
+          </div>
+          <div class="v">
+            <h3>服务理念</h3>
+            <p>话要说在前面：能做什么、不能做什么、多少钱、出了事怎么办。客户知情，比客户满意更重要。</p>
+          </div>
+        </div>
+
+        <div class="commitments">
+          <div class="commit"><h4>明码标价</h4><p>全院区同价，签约前出价目附件，服务中不加价。</p></div>
+          <div class="commit"><h4>不倒号源</h4><p>不承诺加号、不内部插队，号源一律按医院规则办。</p></div>
+          <div class="commit"><h4>全程留痕</h4><p>六个服务节点记录时间，单据当面签收。</p></div>
+          <div class="commit"><h4>隐私保护</h4><p>健康信息单独授权，不截图传播病历影像。</p></div>
+        </div>
+      </div>
+
+      <div class="staff-card">
+        <h3>人员公示</h3>
+        <p class="sub">每位陪诊师入职前完成身份核验、无犯罪记录核查与岗前培训，持有效期内健康证明上岗。以下为在岗人员节选。</p>
+        <table class="staff-table" style="table-layout:fixed">
+          <colgroup><col style="width:22%"><col style="width:24%"><col style="width:27%"><col style="width:27%"></colgroup>
+          <thead><tr><th>工号</th><th>岗位</th><th>岗前培训</th><th>健康证</th></tr></thead>
+          <tbody data-list="team">
+            <tr><td class="mono">AY-011</td><td>陪诊顾问</td><td><span class="ok">已完成</span></td><td><span class="ok">在有效期内</span></td></tr>
+            <tr><td class="mono">AY-018</td><td>陪诊师</td><td><span class="ok">已完成</span></td><td><span class="ok">在有效期内</span></td></tr>
+            <tr><td class="mono">AY-023</td><td>陪诊师</td><td><span class="ok">已完成</span></td><td><span class="ok">在有效期内</span></td></tr>
+            <tr><td class="mono">AY-027</td><td>陪诊师</td><td><span class="ok">已完成</span></td><td><span class="ok">在有效期内</span></td></tr>
+            <tr><td class="mono">AY-031</td><td>陪诊师</td><td><span class="ok">已完成</span></td><td><span class="ok">在有效期内</span></td></tr>
+          </tbody>
+        </table>
+        <p class="sub" style="margin-top:14px;padding-top:12px;border-top:1px solid var(--line-soft)">岗前培训为内部培训记录，<b style="color:var(--warn);font-weight:500">不属于国家准入资格</b>。陪诊师不是医师、不是护士，不具备诊疗资质。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 七条红线 ===== -->
+<section class="sec redlines" id="redlines">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2>七条红线，写进协议</h2></div>
+      <div class="head-note" style="max-width:34ch">这不是口号，是签协议时你要逐条确认的条款。任何一条被触碰，我们承担相应责任。</div>
+    </div>
+
+    <div class="rl-list">
+      <div class="rl"><span class="rl-no mono">01</span><p>不得判读检查结果</p></div>
+      <div class="rl"><span class="rl-no mono">02</span><p>不得参与任何医疗操作</p></div>
+      <div class="rl"><span class="rl-no mono">03</span><p>不得提供医疗建议</p></div>
+      <div class="rl"><span class="rl-no mono">04</span><p>不得代替服务对象选择或同意治疗方案</p></div>
+      <div class="rl"><span class="rl-no mono">05</span><p>不得调整用药方案</p></div>
+      <div class="rl"><span class="rl-no mono">06</span><p>不得隐瞒、篡改、选择性传递关键医疗信息</p></div>
+      <div class="rl"><span class="rl-no mono">07</span><p>不得签署具有法律效力的医疗文书</p></div>
+      <div class="rl"><span class="rl-no mono">—</span><p>以上七条，协议签署时逐条勾选确认，服务全程适用</p></div>
+    </div>
+
+    <p class="rl-note">如果你需要有人帮你判断片子好坏、决定要不要做手术、或者改一改用药，这些请直接找接诊医生。我们能做的是把医生的原话完整带到，一句不改。</p>
+  </div>
+</section>
+
+<!-- ===== 公示 ===== -->
+<section class="sec alt" id="disclosure">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2>该公示的，都在这</h2></div>
+      <p>营业执照、价目、投诉渠道三项为强制公示内容，线上线下保持一致。</p>
+    </div>
+    <div class="disclose-grid">
+      <div class="dcard">
+        <div class="lic">营业执照（示例位）<br>上线前替换为实际执照照片</div>
+        <dl>
+          <dt>主体名称</dt><dd data-edit="entity">武汉××健康服务有限公司（示例）</dd>
+          <dt>信用代码</dt><dd class="mono" data-edit="creditCode">91420100XXXXXXXXXX（示例）</dd>
+          <dt>经营范围</dt><dd data-edit="scope">健康咨询服务（不含诊疗）、便民代办服务、陪同引导服务、病人陪护服务</dd>
+        </dl>
+      </div>
+      <div class="dcard">
+        <h3>价目清单</h3>
+        <dl>
+          <dt>半天陪诊</dt><dd class="mono">198 元 / 4 小时</dd>
+          <dt>全天陪诊</dt><dd class="mono">358 元 / 8 小时</dd>
+          <dt>代取报告</dt><dd class="mono">88 元 / 件</dd>
+          <dt>代取药</dt><dd class="mono">68 元 / 件</dd>
+          <dt>代出入院</dt><dd class="mono">158 元 / 件</dd>
+          <dt>异地陪同</dt><dd>按行程面议</dd>
+        </dl>
+      </div>
+      <div class="dcard">
+        <h3>投诉与联系</h3>
+        <dl>
+          <dt>预约电话</dt><dd class="mono" data-edit="phone">027-8888 0000</dd>
+          <dt>投诉电话</dt><dd class="mono"><span data-edit="complainPhone">027-8888 0011</span></dd>
+          <dt>投诉邮箱</dt><dd data-edit="email">service@example.com</dd>
+          <dt>处理时限</dt><dd data-edit="sla">1 个工作日内联系，3 个工作日内给出处理结论</dd>
+        </dl>
+        <p style="font-size:12px;color:var(--muted);margin-top:12px;line-height:1.8">对服务不满可直接投诉，投诉不影响已发生服务的费用结算，处理结论与整改记录留存备查。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="sec" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2>问得最多的几个问题</h2></div>
+      <p>没找到答案的，直接打上面的电话，或填预约单让我们回给你。</p>
+    </div>
+    <div class="faq" id="faqList" data-list="faq">
+      <div class="faq-item" data-open="false">
+        <button class="faq-q" type="button" aria-expanded="false">陪诊师是医生或护士吗？<span class="sign"></span></button>
+        <div class="faq-a"><p>不是。陪诊师是经过岗前培训的服务人员，不具备医师或护士资质，也不得从事任何医疗操作。他们的工作是跑流程、认路、排队、代办手续，以及把医生说的话完整记录下来。</p></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q" type="button" aria-expanded="false">能不能帮我看一下检查报告？<span class="sign"></span></button>
+        <div class="faq-a"><p>不能，这是红线第一条。我们可以帮你把报告取回来、按期送达，但内容不解读、不判断、不给建议。报告怎么看，请交给接诊医生。</p></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q" type="button" aria-expanded="false">能帮忙挂到专家号、加个号吗？<span class="sign"></span></button>
+        <div class="faq-a"><p>不能。我们不倒卖号源、不承诺内部号、不插队。需要号源请通过医院官方渠道预约，我们可以协助你在手机上完成预约操作。</p></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q" type="button" aria-expanded="false">服务过程中突然不舒服怎么办？<span class="sign"></span></button>
+        <div class="faq-a"><p>立即就近呼叫院内医护，同时通知你预留的紧急联系人，按事先确认的应急预案处置。我们不具备施救资质，现场处置以院内医护人员为准，事后会如实记录全过程。</p></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q" type="button" aria-expanded="false">我的病情信息你们怎么保管？<span class="sign"></span></button>
+        <div class="faq-a"><p>只采集服务必需的信息，健康信息单独授权。档案存在公司系统里，只有管理员、对接你的陪诊师和你本人能查，每一次查看都有记录。留存期满自动销毁，也可要求提前销毁。</p></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q" type="button" aria-expanded="false">临时有事要改期或取消，怎么算？<span class="sign"></span></button>
+        <div class="faq-a"><p>服务开始前 24 小时以上取消，全额退；24 小时内取消，退一半；陪诊师已到院后取消，按半天计。改期不收费，但需看当天排期。所有退费在 3 个工作日内原路退回。</p></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q" type="button" aria-expanded="false">能开发票吗？<span class="sign"></span></button>
+        <div class="faq-a"><p>可以，服务费可开增值税普通发票或专用发票。下单时提供开票信息，服务完成后 3 个工作日内寄出或发电子票。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 预约 ===== -->
+<section class="sec alt" id="booking">
+  <div class="wrap booking-wrap">
+    <div class="booking-intro">
+      <h2>填这张单子，<br>剩下的我们联系你</h2>
+      <p>不用先付款，也不用先注册。填完提交，会生成一张预约单号，工作时段内 8 分钟左右联系你确认。</p>
+      <ul class="side-list">
+        <li><b>预约电话</b><span class="mono"><span data-edit="phone">027-8888 0000</span><span data-edit="serviceHours">（08:00—20:00）</span></span></li>
+        <li><b>需要准备</b><span>就诊人姓名、医院与科室、期望日期</span></li>
+        <li><b>不必准备</b><span>病历、检查单不用上传，面谈时再看</span></li>
+        <li><b>风险筛查</b><span>高龄、危重、认知障碍会单独确认后再决定是否承接</span></li>
+      </ul>
+    </div>
+
+    <form class="form" id="bookingForm" novalidate>
+      <div class="form-row">
+        <div class="field">
+          <label for="f-name">联系人姓名<i>*</i></label>
+          <input id="f-name" name="name" type="text" autocomplete="name" placeholder="怎么称呼您" required>
+        </div>
+        <div class="field">
+          <label for="f-phone">手机号<i>*</i></label>
+          <input id="f-phone" name="phone" type="tel" inputmode="numeric" maxlength="11" autocomplete="tel" placeholder="11 位手机号" required>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="field">
+          <label for="f-city">服务城市 / 区域</label>
+          <input id="f-city" name="city" type="text" placeholder="如：武汉市江汉区">
+        </div>
+        <div class="field">
+          <label for="f-hospital">就诊医院<i>*</i></label>
+          <input id="f-hospital" name="hospital" type="text" placeholder="如：同济医院 汉口院区" required>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="field">
+          <label for="f-dept">就诊科室</label>
+          <input id="f-dept" name="dept" type="text" placeholder="如：心内科 / 骨科复查">
+        </div>
+        <div class="field">
+          <label for="f-date">期望服务日期</label>
+          <input id="f-date" name="date" type="date">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="field">
+          <label for="f-service">服务类型<i>*</i></label>
+          <select id="f-service" name="service" required>
+            <option value="">请选择</option>
+            <option>半天陪诊（4 小时内）</option>
+            <option>全天陪诊（8 小时内）</option>
+            <option>代取报告</option>
+            <option>代取药</option>
+            <option>代办出入院手续</option>
+            <option>异地就医陪同</option>
+            <option>还不确定，想先咨询</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-age">被陪护人年龄</label>
+          <input id="f-age" name="age" type="number" min="0" max="120" placeholder="如：72">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="field">
+          <label for="f-mobility">行动能力</label>
+          <select id="f-mobility" name="mobility">
+            <option>可自理，能走</option>
+            <option>需搀扶</option>
+            <option>需轮椅</option>
+            <option>卧床 / 术后不便</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-risk">是否有以下情况</label>
+          <select id="f-risk" name="risk">
+            <option>无</option>
+            <option>高龄（75 岁以上）</option>
+            <option>危重 / 重症</option>
+            <option>认知障碍 / 记忆减退</option>
+            <option>传染病急性期</option>
+            <option>其他，需单独说明</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="f-desc">病情简述与特殊需求</label>
+        <textarea id="f-desc" name="desc" placeholder="简单说一句就行，比如：老人糖尿病复查，需要抽血和眼底检查，行动慢，需要轮椅。"></textarea>
+      </div>
+
+      <div class="consents">
+        <label class="consent">
+          <input type="checkbox" id="c-redline">
+          <span><b>我已阅读并知悉</b>：本公司仅提供就医流程辅助服务，不属于医疗机构，不提供诊断、报告解读、诊疗建议；七条红线内容我已逐条看过。</span>
+        </label>
+        <label class="consent">
+          <input type="checkbox" id="c-privacy">
+          <span><b>我同意</b>为完成本次服务采集必要的个人信息与健康信息，并知悉留存期与销毁规则。</span>
+        </label>
+      </div>
+
+      <p class="err" id="formErr"></p>
+
+      <div class="form-foot">
+        <button class="btn btn-primary" type="submit" style="min-width:150px">生成预约单</button>
+        <p class="form-hint">提交后会生成一张预约单，可一键复制发给顾问微信，也会显示单号供后续查询。</p>
+      </div>
+    </form>
+
+    <div class="result" id="bookingResult" style="grid-column:1 / -1">
+      <div class="result-head">
+        <h3>预约单已生成</h3>
+        <span class="result-no mono" id="resultNo">AY-2026-1212-01</span>
+      </div>
+      <dl id="resultDl"></dl>
+      <div class="summary" id="resultSummary"></div>
+      <div class="result-actions">
+        <button class="btn btn-primary" id="copyBtn" type="button">复制预约单内容</button>
+        <a class="btn btn-ghost" href="tel:02788880000">直接打电话</a>
+        <button class="btn btn-ghost" id="resetBtn" type="button">再填一张</button>
+      </div>
+      <p class="result-tip">复制后把这段内容发给顾问微信，或直接拨打预约电话报单号。单号请留存，后续查询进度用它。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 页脚 ===== -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4 data-edit="brand">安心陪诊</h4>
+        <p>就医流程辅助服务。范围限陪同引导、代办手续、取报告取药、必要生活辅助与过程记录。</p>
+        <p style="margin-top:10px">预约 <span data-edit="phone">027-8888 0000</span><br>投诉 <span data-edit="complainPhone">027-8888 0011</span></p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <div class="foot-links">
+          <a href="#price">服务与价目</a>
+          <a href="#flow">服务流程</a>
+          <a href="#redlines">七条红线</a>
+          <a href="#disclosure">公示信息</a>
+        </div>
+      </div>
+      <div>
+        <h4>合规提示</h4>
+        <p data-edit="disclaimerFooter">不属于医疗机构，不提供诊断、报告解读与诊疗建议。所有医疗决策遵从执业医师指导。</p>
+      </div>
+    </div>
+    <p class="foot-disc">本公司仅提供就医流程辅助服务，不属于医疗机构，不提供诊断、报告解读、诊疗建议，所有医疗决策遵从执业医师指导。岗前培训为内部培训记录，不属于国家准入资格。</p>
+    <div class="copyright">
+      <span data-edit="copyright">© 2026 武汉××健康服务有限公司（示例主体）</span>
+      <span data-edit="icp">ICP 备案号：备案后填写</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  /* 移动端导航 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('nav');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  /* 案例筛选 */
+  var filters = document.querySelectorAll('.filter');
+  var cases = document.querySelectorAll('#caseList .case');
+  filters.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filters.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      var key = btn.getAttribute('data-filter');
+      cases.forEach(function(c){
+        var show = (key === 'all') || (c.getAttribute('data-type') === key);
+        c.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  /* FAQ 手风琴 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.getAttribute('data-open') === 'true';
+      document.querySelectorAll('.faq-item').forEach(function(o){
+        o.setAttribute('data-open','false');
+        o.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.setAttribute('data-open','true');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 预约表单 */
+  var form = document.getElementById('bookingForm');
+  var err = document.getElementById('formErr');
+  var result = document.getElementById('bookingResult');
+  var resultDl = document.getElementById('resultDl');
+  var resultSummary = document.getElementById('resultSummary');
+  var resultNo = document.getElementById('resultNo');
+  var lastText = '';
+
+  function showErr(msg){
+    err.textContent = msg;
+    err.classList.add('show');
+  }
+  function clearErr(){ err.classList.remove('show'); err.textContent=''; }
+
+  var dateInput = document.getElementById('f-date');
+  var today = new Date();
+  var pad = function(n){ return n < 10 ? '0' + n : '' + n; };
+  dateInput.min = today.getFullYear() + '-' + pad(today.getMonth()+1) + '-' + pad(today.getDate());
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    clearErr();
+    var g = function(id){ return document.getElementById(id); };
+    var v = function(id){ return g(id) ? g(id).value.trim() : ''; };
+    var name = v('f-name');
+    var phone = v('f-phone');
+    var hospital = v('f-hospital');
+    var service = v('f-service');
+
+    if(!name){ return showErr('请填写联系人姓名'); }
+    if(!/^1\d{10}$/.test(phone)){ return showErr('手机号格式不对，请填 11 位手机号'); }
+    if(!hospital){ return showErr('请填写就诊医院'); }
+    if(!service){ return showErr('请选择服务类型'); }
+    if(!g('c-redline').checked){ return showErr('请先勾选「已阅读并知悉服务边界与七条红线」'); }
+    if(!g('c-privacy').checked){ return showErr('请先勾选个人信息与健康信息采集授权'); }
+
+    var d = new Date();
+    var no = 'AY-' + d.getFullYear() + pad(d.getMonth()+1) + pad(d.getDate()) + '-' + pad(Math.floor(Math.random()*89)+11);
+    resultNo.textContent = no;
+
+    var rows = [
+      ['联系人', name],
+      ['手机号', phone],
+      ['服务区域', v('f-city') || '未填写'],
+      ['就诊医院', hospital],
+      ['就诊科室', v('f-dept') || '未填写'],
+      ['期望日期', v('f-date') || '未填写'],
+      ['服务类型', service],
+      ['被陪护人', (v('f-age') ? v('f-age') + ' 岁' : '未填写') + ' · ' + v('f-mobility')],
+      ['风险提示', v('f-risk')]
+    ];
+    resultDl.innerHTML = rows.map(function(r){
+      return '<dt>' + r[0] + '</dt><dd>' + r[1].replace(/</g,'&lt;') + '</dd>';
+    }).join('');
+
+    lastText = '【安心陪诊 · 预约单 ' + no + '】\n'
+      + rows.map(function(r){ return r[0] + '：' + r[1]; }).join('\n')
+      + (v('f-desc') ? '\n病情简述：' + v('f-desc') : '')
+      + '\n\n（本人已知悉：本公司不属于医疗机构，不提供诊断、报告解读与诊疗建议）';
+    resultSummary.textContent = lastText;
+
+    form.style.display = 'none';
+    result.classList.add('show');
+    result.scrollIntoView({behavior:'smooth', block:'center'});
+  });
+
+  document.getElementById('resetBtn').addEventListener('click', function(){
+    form.reset();
+    clearErr();
+    result.classList.remove('show');
+    form.style.display = '';
+    form.scrollIntoView({behavior:'smooth', block:'center'});
+  });
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var btn = this;
+    var done = function(){
+      var old = btn.textContent;
+      btn.textContent = '已复制，去发给顾问微信';
+      setTimeout(function(){ btn.textContent = old; }, 2400);
+    };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(lastText).then(done).catch(fallback);
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = lastText;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ alert('复制失败，请手动选中下方文字复制'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 锚点平滑滚动（尊重 reduced motion） */
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id = a.getAttribute('href').slice(1);
+      var el = id ? document.getElementById(id) : null;
+      if(!el) return;
+      e.preventDefault();
+      el.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block:'start'});
+    });
+  });
+})();
+</script>
+
+
+
+</body>
+</html>
